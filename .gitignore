@@ -1,0 +1,18 @@
+# KiCad otomatik yedek/geçmiş klasörü (kendi gizli git deposunu içerir)
+.history/
+
+# Kişisel KiCad ayarları (pencere düzeni, açık katmanlar vb.)
+*.kicad_prl
+
+# KiCad geçici ve yedek dosyaları
+*-backups/
+*.bak
+*.lck
+~*.lck
+fp-info-cache
+_autosave-*
+\#auto_saved_files\#
+
+# Windows
+Thumbs.db
+desktop.ini
